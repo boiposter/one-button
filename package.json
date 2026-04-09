@@ -1,0 +1,13 @@
+{
+  "name": "one-button",
+  "version": "1.0.0",
+  "description": "Retro arcade 1v1 tap battle game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0",
+    "ws": "^8.20.0"
+  }
+}
